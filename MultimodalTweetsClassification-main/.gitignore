@@ -213,3 +213,9 @@ temp/
 .env
 *.ipynb
 sample_data/
+
+.venv/
+.venv311/
+__pycache__/
+*.pyc
+.env
